@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "server": "https://businesscentral.dynamics.com",
+            "environmentType": "Sandbox",
+            "environmentName": "Asset_JGT",
+            "tenant": "1487505a-1314-494f-a91b-55754a9f3d2e",
+            "startupObjectId": 60266,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync"
+        }
+    ]
+}

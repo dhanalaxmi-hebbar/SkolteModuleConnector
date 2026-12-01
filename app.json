@@ -1,0 +1,32 @@
+{
+  "id": "a4f3c9d2-8e6b-4a1d-9c5f-2b7e4d8a1f60",
+  "name": "Admin Page",
+  "publisher": "Default Publisher",
+  "version": "1.0.0.17",
+  "brief": "Lets Skolte turn any supported module on or off for any client company from one screen, without re-engineering setup per client.",
+  "description": "Connector Framework: a hub-and-spoke base app that every client installs. Each module app (Core, Distribution, Construction/Project Mgmt, CRM, ...) depends only on this app and registers itself via an enum extension + a contract codeunit implementing the Module Connector interface. This app depends on nothing, so it ships and works before a single module exists.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 60000,
+      "to": 60999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
